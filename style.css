@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f6f1ed;
+}
+
+.hero {
+    background-image: url("images/back.jpeg");
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 230px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.hero-text p {
+    font-size: 20px;
+    
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: absolute;  
+    bottom: 20px;        
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.nav-buttons button {
+    background-color: #efe3d7;   
+    color: #5a3a1e;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-buttons button:hover,
+.nav-buttons button.active {
+    background-color: #7b4a28;
+    color: white;
+}
+
+.content {
+    width: 85%;
+    margin: auto;
+    margin-bottom: 40px;
+    margin-top: 20px; 
+}
+
+.content h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.card p {
+    font-size: 14px;
+    padding: 0 15px;
+}
+
+.card button {
+    margin: 15px 0 20px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #7b4a28;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background-color: #5a371c;
+}
+.content h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 600;
+    color: #5a3a1e;
+    position: relative;
+}
+
+.content h2::before,
+.content h2::after {
+    content: "";
+    position: absolute;
+    top: 50%;            
+    width: 40%;           
+    height: 1px;          
+    background-color: rgba(90, 58, 30, 0.2); 
+}
+
+.content h2::before {
+    left: 0;
+}
+
+.content h2::after {
+    right: 0;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Bad Historical Hall</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f6f1ed;
+        }
+
+        header {
+            background-image: url("images/site1.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            position: relative;
+        }
+
+        header h1 {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 36px;
+            background-color: rgba(0,0,0,0.3);
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+
+        .content {
+            width: 80%;
+            margin: 40px auto;
+        }
+
+        .content h2 {
+            text-align: left;
+            color: #5a3a1e;
+            margin-bottom: 15px;
+        }
+
+        .content p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #7b4a28;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #5a371c;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Al-Bad Historical Hall</h1>
+    </header>
+
+    <div class="content">
+        <h2>About the Site</h2>
+        <p>
+            Al-Bad Historical Hall is one of the most important historical landmarks in Sebastia. 
+            It showcases ancient architecture and provides insight into the local history and culture. 
+            Visitors can explore the hall and learn about the traditions of the region.
+        </p>
+
+        <h2>Visiting Information</h2>
+        <p>
+            Open daily from 9:00 AM to 5:00 PM. Entry is free for children under 12, and guided tours 
+            are available for groups upon request. Photography is allowed, but please respect the artifacts.
+        </p>
+
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="images/site1.jpg" alt="Al-Bad Hall 1">
+            <img src="images/site1-2.jpg" alt="Al-Bad Hall 2">
+            <img src="images/site1-3.jpg" alt="Al-Bad Hall 3">
+        </div>
+
+        <a href="index.html" class="back-button">← Back to Home</a>
+    </div>
+
+</body>
+</html>

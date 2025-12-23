@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colonnaded Street</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f6f1ed;
+        }
+
+        header {
+            background-image: url("images/ColonnadedStreet.jpg.jpeg");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            position: relative;
+        }
+
+        header h1 {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 36px;
+            background-color: rgba(0,0,0,0.3);
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+
+        .content {
+            width: 80%;
+            margin: 40px auto;
+        }
+
+        .content h2 {
+            text-align: left;
+            color: #5a3a1e;
+            margin-bottom: 15px;
+        }
+
+        .content p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #7b4a28;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #5a371c;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Colonnaded Street</h1>
+    </header>
+
+    <div class="content">
+        <h2>About the Site</h2>
+        <p>
+           The Colonnaded Street was the main ceremonial and commercial street of Roman Sebastia and served as the city’s historic entrance. It extended for approximately 800 to 1000 meters, with a width ranging between 12 and 16 meters.
+The street was lined on both sides with massive Corinthian columns set on stone bases, spaced more than three meters apart. These columns may have supported decorative arches, creating a grand and majestic urban avenue. Today, the remaining columns can still be seen among olive trees, offering a powerful glimpse into the grandeur of Roman city planning.
+        </p>
+
+        <h2>Visiting Information</h2>
+        <p>
+           Open-air site, accessible all day . 
+           Long walking distance—comfortable shoes advised .
+
+        </p>
+
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="images/ColonnadedStreet1.jpg.jpeg" alt="Colonnaded Street 1">
+            <img src="images/ColonnadedStreet2.jpg.jpeg" alt="Colonnaded Street 2">
+            <img src="images/ColonnadedStreet3.jpg.jpeg" alt="Colonnaded Street"
+           >
+        </div>
+
+        <a href="index.html" class="back-button">← Back to Home</a>
+    </div>
+
+</body>
+</html>
+
+

@@ -1,0 +1,118 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Bad Historical Hall</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f6f1ed;
+        }
+
+        header {
+            background-image: url("images/TheMonasteryChurch.jpg.jpeg");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            position: relative;
+        }
+
+        header h1 {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 36px;
+            background-color: rgba(0,0,0,0.3);
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+
+        .content {
+            width: 80%;
+            margin: 40px auto;
+        }
+
+        .content h2 {
+            text-align: left;
+            color: #5a3a1e;
+            margin-bottom: 15px;
+        }
+
+        .content p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #7b4a28;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #5a371c;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>The Monastery Church</h1>
+    </header>
+
+    <div class="content">
+        <h2>About the Site</h2>
+        <p>
+         The Monastery Church is a Byzantine church dating back to the 5th–6th centuries AD, built on the southern slope of Sebastia’s archaeological hill. According to tradition, it marks the site where the head of John the Baptist was beheaded.
+The church followed a small basilica plan with a central dome supported by four pillars and a semi-circular apse to the east. Christian tradition links the site to the biblical story of Herod Antipas, Salome, and the beheading of John the Baptist, making it an important pilgrimage destination
+</p>
+
+        <h2>Visiting Information</h2>
+        <p>
+          Open daily. 
+          Religious site—quiet and respectful visits recommended.
+
+        </p>
+
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="images/monastrychurch1.jpg.jpeg" alt=" The Monastery Church 1">
+            <img src="images/monastrychurch2.jpg.jpeg" alt="The Monastery Church 2">
+        </div>
+
+        <a href="index.html" class="back-button">← Back to Home</a>
+    </div>
+
+</body>
+</html>
+
+
